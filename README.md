@@ -178,17 +178,4 @@ Inspired by Apple's design language:
 - [ ] Integration with GitHub API
 - [ ] Slack/Discord notifications
 
-## 📄 License
 
-MIT License - Feel free to use this project for learning or as a starting point for your own applications.
-
-## 🙏 Acknowledgments
-
-- Next.js team for the amazing framework
-- dnd-kit for the drag-and-drop functionality
-- Recharts for beautiful charts
-- Tailwind CSS for the utility-first approach
-
----
-
-**Built with ❤️ using fake data and modern web technologies**
